@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Production build & cache outputs
+dist/
+frontend/dist/
+build/
+.vite/
+.cache/
+
+# Environment variables & secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# Local SQLite databases & runtime data
+*.db
+*.sqlite
+*.sqlite3
+grievances.db
+backend/grievances.db
+
+# Logs
+logs/
+*.log
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

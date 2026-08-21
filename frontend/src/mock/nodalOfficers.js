@@ -1,0 +1,32 @@
+export const nodalOfficers = [
+  {
+    id: 'officer-1',
+    name: 'Shri Rajesh Kumar',
+    designation: 'Deputy Commissioner (Civic Infrastructure)',
+    email: 'nodal.roads@bbmp.gov.in',
+    phone: '+91 80 2234 5678',
+    count: 5,
+    intensity: 'high',
+    position: [12.9716, 77.5946],
+  },
+  {
+    id: 'officer-2',
+    name: 'Ms. Anitha Rao',
+    designation: 'Assistant Commissioner (Traffic)',
+    email: 'traffic.assist@bbmp.gov.in',
+    phone: '+91 80 2299 1122',
+    count: 3,
+    intensity: 'med',
+    position: [12.9352, 77.6245],
+  },
+  {
+    id: 'officer-3',
+    name: 'Mr. Kiran Patel',
+    designation: 'Executive Engineer (Public Works)',
+    email: 'pw.engineer@bbmp.gov.in',
+    phone: '+91 80 2211 3344',
+    count: 2,
+    intensity: 'low',
+    position: [12.9784, 77.6408],
+  },
+];
